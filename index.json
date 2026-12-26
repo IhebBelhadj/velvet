@@ -5,11 +5,70 @@
     "name": "Velvet",
     "key": "ed25519:q8xnXoc7RZtSmZoNi9KmDQSnxpEKq3AKrV15aFVL4IQ="
   },
-  "generatedAt": "2026-12-26T17:02:31.549Z",
+  "generatedAt": "2026-12-26T17:20:44.414Z",
   "plugins": [
     {
       "id": "velvet",
       "versions": [
+        {
+          "version": "1.7.0",
+          "url": "https://ihebbelhadj.github.io/velvet/velvet-1.7.0.ppx",
+          "sha256": "82e64e884ee69dc4b40fd0a6877a9133f4e54bbac00f35a0642cc6a90475e27f",
+          "size": 41516,
+          "releasedAt": "2026-12-26",
+          "api": {
+            "server": "^1.5",
+            "nav": "^1",
+            "ui": "^1"
+          },
+          "audience": "adults",
+          "permissions": {
+            "network": [
+              "apibay.org",
+              "therarbg.to",
+              "therarbg.com",
+              "api.theporndb.net",
+              "api.themoviedb.org",
+              "sex-empere.org",
+              "morencius.com",
+              "playmogo.com",
+              "*.acek-cdn.com",
+              "*.dramiyos-cdn.com",
+              "*.cloudatacdn.com",
+              "thesextube.net",
+              "luluvid.com",
+              "luluvido.com",
+              "luluvdoo.com",
+              "luluvdo.com",
+              "lulustream.com",
+              "lplaygo.com",
+              "luplaylu.com",
+              "*.tnmr.org",
+              "*.cdn-tnmr.org",
+              "xhamster.com",
+              "*.xhcdn.com",
+              "www.xnxx.com",
+              "*.xnxx-cdn.com"
+            ],
+            "images": [
+              "sex-empire.org",
+              "*.metadataapi.net",
+              "*.theporndb.net"
+            ],
+            "storage": "1MB",
+            "secrets": [
+              "tmdbApiKey",
+              "theporndbApiKey"
+            ],
+            "play": true,
+            "sources": [
+              "magnet",
+              "http",
+              "hls"
+            ]
+          },
+          "lifecycle": "stable"
+        },
         {
           "version": "1.6.7",
           "url": "https://ihebbelhadj.github.io/velvet/velvet-1.6.7.ppx",
